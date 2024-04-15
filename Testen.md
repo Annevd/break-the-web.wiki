@@ -116,4 +116,10 @@ Het eerste formulier dat ik getest heb is het invullen van je postcode om dichtb
 <img height= 250 src="https://github.com/Annevd/break-the-web/assets/144004647/ace5c1b5-56ff-4362-aefb-6d8d134c9713">
 <img width= 300 src="https://github.com/Annevd/break-the-web/assets/144004647/8f29679b-4b35-4f05-b380-657e42f96e7d">
 
+Vervolgens heb ik het aanmeldformulier voor de klantenpas getest, eerst _**met**_ Javascript. Zoals je kan zien werkt dit goed, en heeft het duidelijke UI states zoals wanneer je email klopt of wanneer je nog niet iets heb ingevuld wat wel moet.
+
+![image](https://github.com/Annevd/break-the-web/assets/144004647/5f665aac-9f63-4dad-9190-c64f09ab165a)
+
+Tot slot heb ik dit zelfde formulier getest _**zonder**_ Javascript.
+
 
