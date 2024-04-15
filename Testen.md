@@ -46,3 +46,9 @@ Ik heb de prestaties van hema.nl getest met én zonder een adblocker.
 Zoals te zien is uit de Pagespeed Insights test is de website inderdaad trager _**met**_ een adblocker. Met name de blocking speed duurt een stuk langer dan zonder de adblocker.
 
 ### Oplossingen
+
+In dit geval levert de adblocker niet per se grote problemen op voor de gebruiker. Het verschil van de snelheid ziet in de milisecondes dus de gebruiker zal daar weinig van merken. Aangezien alles zoals formulieren, afbeeldingen en interacties het goed doen, loop de gebruiker alleen een paar popups mis. De vraag is of deze veel toegevoegde waarde hebben voor de gebruiker experience.
+
+Om er toch voor te zorgen dat je alle popups wel te zien krijgt kan je de adblocker voorlopig gewoon uitschakelen.
+
+Als developer zou je kunnen overwegen een melding te maken waarin iets staat als "Schakel uw adblocker uit voor de beste ervaring!".
