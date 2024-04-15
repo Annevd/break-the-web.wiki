@@ -129,3 +129,6 @@ Tot slot heb ik dit zelfde formulier getest _**zonder**_ Javascript. Zoals je ka
 Bij de carrousels kan je gebruik maken van een overflow: auto/scroll met scroll-snap zodat je zonder javascript nog steeds door de items kunt scrollen/swipen.
 
 Om er voor te zorgen dat je menu nog werkt als Javascript uitstaat kan je gebruik maken van Progressive Enhancement. Zorg er eerst voor dat je menu werkt met semantische HTML en CSS, en voeg daarna Javascript to om de USer Experience en functionaliteit te verbeteren.
+
+UI states voor de forms zijn volledig met CSS te maken, je hebt daar niet per se Javascript voor nodig.
+Je kan gebruik maken van pseudo-classes zoals bijvoorbeeld `:invalid` of `:disabled`.
