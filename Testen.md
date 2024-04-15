@@ -2,7 +2,10 @@
 
 Ik heb ervoor gekozen om de website van Hema te testen. Hier is namelijk veel content aanwezig, net zoals afbeeldingen, formulieren en andere interacties.
 
+**Dit zijn de resultaten van de performance audit via lighthouse:**
 
+<img height= 500 src="https://github.com/Annevd/break-the-web/assets/144004647/7299c8e2-d836-4fb2-9eb9-3dcc114e9b1b">
+<img height= 500 src="https://github.com/Annevd/break-the-web/assets/144004647/229f5673-1914-40a0-816f-20a89e10ea44">
 
 ## Ad/Contentblocker test
 
