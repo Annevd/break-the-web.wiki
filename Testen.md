@@ -11,7 +11,13 @@ Ik heb eerst de website van Hema bezocht _**zonder**_ een adblocker. Als eerste 
 
 <img height= 500 src="https://github.com/Annevd/break-the-web/assets/144004647/1a99293a-21f4-47c3-a92e-e07d76adaf27">
 
-Alle formulieren werken ook zoals het hoort.
+Tot slot kreeg ik nog een laatste popup met daarin een formulier. Dit werkte ook zoals het hoort:
+
+<img height= 500 src="https://github.com/Annevd/break-the-web/assets/144004647/fb627c4e-5339-4689-84a3-18b6702e4b7a">
+
+Het ziet ernaar uit dat er verder niks ontbreekt.
+
+Vervolgens heb ik hetzelfde getest maar nu _**met**_ adblocker.
 
 
 3. **Controleer functionaliteit:** Test de functionaliteit van de website, zoals interactieve elementen, formulieren, video's en andere ingebouwde functies.
