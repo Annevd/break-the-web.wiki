@@ -113,7 +113,7 @@ De navigatie krijgt een apart hover effect als je het probeert te openen maar er
 
 Het eerste formulier dat ik getest heb is het invullen van je postcode om dichtbij zijnde Hema winkels te vinden. Dit werkt ook zonder javascript goed.
 
-<img height= 250 src="https://github.com/Annevd/break-the-web/assets/144004647/ace5c1b5-56ff-4362-aefb-6d8d134c9713">
+<img height= 220 src="https://github.com/Annevd/break-the-web/assets/144004647/ace5c1b5-56ff-4362-aefb-6d8d134c9713">
 <img width= 300 src="https://github.com/Annevd/break-the-web/assets/144004647/8f29679b-4b35-4f05-b380-657e42f96e7d">
 
 Vervolgens heb ik het aanmeldformulier voor de klantenpas getest, eerst _**met**_ Javascript. Zoals je kan zien werkt dit goed, en heeft het duidelijke UI states zoals wanneer je email klopt of wanneer je nog niet iets heb ingevuld wat wel moet.
