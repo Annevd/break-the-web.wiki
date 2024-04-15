@@ -19,6 +19,20 @@ Ik heb ervoor gekozen om de website van Hema te testen. Hier is namelijk veel co
 
 ### Oplossingen
 
+Zoals te zien uit de resultaten scoort Hema goed op de First Contentful Paint, Largest Contentful Paint en de Cumulative Layout Shift.
+Bij Total Blocking Time en Speed Index is er nog ruimte voor verbetering.
+
+**Om de Total Blocking Time te verbeteren kan je deze punten overwegen:**
+
+- **Minimize main-thread work:** Verminder de tijd die de browser besteedt aan het verwerken van JavaScript (JS), zoals het analyseren, compileren en uitvoeren. Dit kun je doen door kleinere JS-bestanden te gebruiken, waardoor de website sneller kan laden.
+- **Avoid an excessive DOM size:** Een grote DOM kan leiden tot meer geheugengebruik, langere berekeningen van styles en lay-outaanpassingen. Dit kan de prestaties van de website negatief beïnvloeden. 
+
+**Om de Speed Index te verbeteren kan je deze punten overwegen:**
+
+- **Optimaliseer je JS en CSS**
+- **Optimaliseer afbeeldingen**
+- **Minimaliseer HTTP-verzoeken**
+
 ## Ad/Contentblocker test
 
 Aan de hand van een simpel stappenplan heb ik de website van Hema getest:
