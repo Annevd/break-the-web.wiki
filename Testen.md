@@ -108,3 +108,12 @@ Ook het menu werkt zonder Javascript helemaal **niet**.
 De navigatie krijgt een apart hover effect als je het probeert te openen maar er gebeurd verder niks.
 
 ![image](https://github.com/Annevd/break-the-web/assets/144004647/a31cc366-90fd-4185-872e-e0421e651165)
+
+### Formulieren
+
+Het eerste formulier dat ik getest heb is het invullen van je postcode om dichtbij zijnde Hema winkels te vinden. Dit werkt ook zonder javascript goed.
+
+<img height= 250 src="https://github.com/Annevd/break-the-web/assets/144004647/ace5c1b5-56ff-4362-aefb-6d8d134c9713">
+<img width= 300 src="https://github.com/Annevd/break-the-web/assets/144004647/8f29679b-4b35-4f05-b380-657e42f96e7d">
+
+
