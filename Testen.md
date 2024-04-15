@@ -1,6 +1,10 @@
 ## Performance test [Hema](https://www.hema.nl/)
 
-## Ad/Contentblocker test Hema
+Ik heb ervoor gekozen om de website van Hema te testen. Hier is namelijk veel content aanwezig, net zoals afbeeldingen, formulieren en andere interacties.
+
+
+
+## Ad/Contentblocker test
 
 Aan de hand van een simpel stappenplan heb ik de website van Hema getest:
 
