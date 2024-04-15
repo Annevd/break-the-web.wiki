@@ -85,3 +85,20 @@ In dit geval levert de adblocker niet per se grote problemen op voor de gebruike
 Om er toch voor te zorgen dat je alle popups wel te zien krijgt kan je de adblocker voorlopig gewoon uitschakelen.
 
 Als developer zou je kunnen overwegen een melding te maken waarin iets staat als "Schakel uw adblocker uit voor de beste ervaring!".
+
+## Javascript test
+
+Om deze test uit te voeren ben ik begonnen met Javascript uit te zetten op de website van Hema.
+Mijn bevindingen zijn als volgt:
+
+### Carrousels
+
+Op de homepage van Hema bevinden zich een aantal carrousels. _**Met**_ Javascript verschijnen bij allemaal pijltjes om naar links en naar rechts te bewegen zodra je hovert over de carrousel.
+
+<img width= 900 src="https://github.com/Annevd/break-the-web/assets/144004647/f2c899f5-b991-4f9e-b452-a2957426b5cf">
+<img width= 900 src="https://github.com/Annevd/break-the-web/assets/144004647/0c3f0905-9010-4f7f-bb5e-2f2304798dd9">
+
+_**Zonder**_ Javascript daarentegen werken deze helemaal niet meer. Zodra je over de carrousels hovert verschijnt wel het eerst volgende item, maar er is geen mogelijkheid om er door heen te scrollen of swipen. De pijltjes verschijnen ook niet. Ook is er onder de navigatie een element te zien die er normaal niet staat.
+
+<img width= 900 src="https://github.com/Annevd/break-the-web/assets/144004647/13828945-1d1e-45a6-a964-0365df72aa84">
+
