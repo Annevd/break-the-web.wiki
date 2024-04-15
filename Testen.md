@@ -102,3 +102,9 @@ _**Zonder**_ Javascript daarentegen werken deze helemaal niet meer. Zodra je ove
 
 <img width= 900 src="https://github.com/Annevd/break-the-web/assets/144004647/13828945-1d1e-45a6-a964-0365df72aa84">
 
+### Menu
+
+Ook het menu werkt zonder Javascript helemaal **niet**.
+De navigatie krijgt een apart hover effect als je het probeert te openen maar er gebeurd verder niks.
+
+
