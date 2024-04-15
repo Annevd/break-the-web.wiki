@@ -40,8 +40,8 @@ Ik heb de prestaties van hema.nl getest met én zonder een adblocker.
 
 **1. Zonder adblocker / 2. met adblocker**
 
-<img height= 400 src="https://github.com/Annevd/break-the-web/assets/144004647/c7cf0b80-8220-4968-aa8b-ed87555a9d04">
-<img height= 400 src="https://github.com/Annevd/break-the-web/assets/144004647/d57a638b-695b-4e9e-a4fa-0d73eac20e4a">
+<img height= 300 src="https://github.com/Annevd/break-the-web/assets/144004647/c7cf0b80-8220-4968-aa8b-ed87555a9d04">
+<img height= 300 src="https://github.com/Annevd/break-the-web/assets/144004647/d57a638b-695b-4e9e-a4fa-0d73eac20e4a">
 
 
 
