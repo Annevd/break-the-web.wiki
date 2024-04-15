@@ -124,4 +124,8 @@ Tot slot heb ik dit zelfde formulier getest _**zonder**_ Javascript. Zoals je ka
 
 <img width= 400 src="https://github.com/Annevd/break-the-web/assets/144004647/b11f66dc-2149-462d-b96d-b1acee8d2253">
 
+### Oplossingen
 
+Bij de carrousels kan je gebruik maken van een overflow: auto/scroll met scroll-snap zodat je zonder javascript nog steeds door de items kunt scrollen/swipen.
+
+Om er voor te zorgen dat je menu nog werkt als Javascript uitstaat kan je gebruik maken van Progressive Enhancement. Zorg er eerst voor dat je menu werkt met semantische HTML en CSS, en voeg daarna Javascript to om de USer Experience en functionaliteit te verbeteren.
