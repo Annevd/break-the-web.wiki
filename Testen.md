@@ -11,6 +11,8 @@ Ik heb eerst de website van Hema bezocht _**zonder**_ een adblocker. Als eerste 
 
 <img height= 500 src="https://github.com/Annevd/break-the-web/assets/144004647/1a99293a-21f4-47c3-a92e-e07d76adaf27">
 
+Alle formulieren werken ook zoals het hoort.
+
 
 3. **Controleer functionaliteit:** Test de functionaliteit van de website, zoals interactieve elementen, formulieren, video's en andere ingebouwde functies.
 4. **Meet de laadtijd van de website met en zonder de ad- en content blockers ingeschakeld.** Met bijvoorbeeld Pagespeed Insights.
