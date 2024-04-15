@@ -7,6 +7,18 @@ Ik heb ervoor gekozen om de website van Hema te testen. Hier is namelijk veel co
 <img height= 500 src="https://github.com/Annevd/break-the-web/assets/144004647/7299c8e2-d836-4fb2-9eb9-3dcc114e9b1b">
 <img height= 500 src="https://github.com/Annevd/break-the-web/assets/144004647/229f5673-1914-40a0-816f-20a89e10ea44">
 
+- **First Contentful Paint (FCP)** is het moment waarop de eerste tekst of afbeelding zichtbaar wordt op een website. 
+
+- **Largest Contentful Paint (LCP)** is het moment waarop de grootste tekst of afbeelding op een website zichtbaar wordt. 
+
+- **Total Blocking Time (TBT)** is de som van alle tijd tussen het moment van de First Contentful Paint (FCP) en het moment waarop de website volledig interactief is. De 410 milliseconden betekenen dat er in totaal 410 ms was waarin de website niet zo soepel reageerde als zou moeten tussen het moment dat de eerste inhoud zichtbaar werd (First Contentful Paint) en het moment waarop de website volledig interactief werd.
+
+- **Cumulative Layout Shift (CLS)** meet hoeveel de zichtbare elementen op een website bewegen terwijl je aan het scrollen bent.
+
+- **Speed Index** geeft aan hoe snel de inhoud van een pagina zichtbaar wordt voor de gebruiker. 
+
+### Oplossingen
+
 ## Ad/Contentblocker test
 
 Aan de hand van een simpel stappenplan heb ik de website van Hema getest:
