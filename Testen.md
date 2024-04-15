@@ -107,4 +107,4 @@ _**Zonder**_ Javascript daarentegen werken deze helemaal niet meer. Zodra je ove
 Ook het menu werkt zonder Javascript helemaal **niet**.
 De navigatie krijgt een apart hover effect als je het probeert te openen maar er gebeurd verder niks.
 
-
+![image](https://github.com/Annevd/break-the-web/assets/144004647/a31cc366-90fd-4185-872e-e0421e651165)
