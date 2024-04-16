@@ -24,7 +24,7 @@ Een performance test zoals bijvoorbeeld Lighthouse kijkt naar de volgende metric
  
 ### Hoe kun je dit testen?
 
-Dit kun je testen via Lighthouse of services zoals Lightspeed Insights.
+Dit kun je testen via Lighthouse of services zoals Pagespeed Insights.
 
 ### Bronnen
 - [Lighthouse Performance Score Metrics](https://developer.chrome.com/docs/lighthouse/performance/performance-scoring#metric-scores)
