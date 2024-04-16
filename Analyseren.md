@@ -25,6 +25,39 @@ Een performance test zoals bijvoorbeeld Lighthouse kijkt naar de volgende metric
 ### Bronnen
 - [Lighthouse Performance Score Metrics](https://developer.chrome.com/docs/lighthouse/performance/performance-scoring#metric-scores)
 
+## 6. JavaScript
+ 
+### Wat als Javascript niet werkt?
+ 
+- Interactieve elementen zoals knoppen en formulieren werken niet meer, dus je kunt niet klikken of iets invullen.
+- Dynamische inhoud zoals pop-ups en carrousels worden niet geladen, dus je mist mogelijk belangrijke informatie.
+- Formulieren worden niet gevalideerd, dus je kunt per ongeluk onjuiste gegevens verzenden.
+- Geen coole visuele effecten zoals animaties of hover-effecten, dus de site ziet er misschien een beetje saai uit.
+- Moderne webapplicaties met geavanceerde functies zoals kaarten of online betalingen werken mogelijk helemaal niet.
+ 
+### Hoe kun je je website zo goed mogelijk laten werken zonder JavaScript?
+ 
+Als je je website wilt laten werken zonder JavaScript, moet je teruggaan naar de basis. Zorg ervoor dat alle links, knoppen en formulieren enz werken zonder dat er JavaScript nodig is. Houd het simpel en vermijd fancy dynamische effecten. Focus op een goede structuur en duidelijke navigatie/ui, zodat gebruikers gemakkelijk kunnen vinden wat ze zoeken. En vergeet niet om te testen!!! Om dit te bereiken kun je gebruik maken van Progressive Enhancement:
+ 
+**HTML (Laag 1 - Basisfunctionaliteit):**
+Zorg ervoor dat de HTML-structuur van je website solide is en alle essentiële inhoud bevat.
+Gebruik semantische HTML-elementen voor navigatie, inhoud en formulieren, zodat de website toegankelijk is en goed werkt zonder opmaak.
+ 
+**CSS (Laag 2 - Visueel):**
+* Verbeter de visuele presentatie van je website met CSS, maar zorg ervoor dat de inhoud nog steeds begrijpelijk en toegankelijk is zonder opmaak.
+* Maak gebruik van CSS voor het stylen van tekst, lay-out, kleuren, en dingen als hovers etc.
+ 
+**JavaScript (Laag 3 - Optionele enhancements - The fun stuff):**
+* Voeg optioneel JavaScript toe om de gebruikerservaring te verbeteren en interactieve functies toe bouwen.
+* Gebruik JavaScript voor het implementeren van dynamische elementen zoals modale vensters, dropdown-menu's en carrousels, maar zorg ervoor dat de basisfunctionaliteit van de website nog steeds werkt zonder JavaScript.
+ 
+### Hoe kun je dit testen?
+
+Je kunt dit testen op je website door de Javascript in je browserinstellingen uit te zetten. 
+
+### Bronnen 
+[Wat is progressive enhancement?](https://accessify.cloud/nl/resources/blog/20230324-wat-is-progressive-enhancement-en-is-deze-theorie-nog-van-belang-in-2023/)
+
 ## 7. Content/Ad blockers
 
 Adblockers kun je gebruiken om advertenties en tracking cookies in de webbrowser te blokkeren. 
