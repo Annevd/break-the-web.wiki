@@ -22,6 +22,10 @@ Een performance test zoals bijvoorbeeld Lighthouse kijkt naar de volgende metric
 4. **Cumulative Layout Shift (CLS):** Houd je layout stable terwijl de pagina laadt. Voorkom dat elementen verschuiven terwijl de gebruiker ermee bezig is, zodat ze niet per ongeluk op de verkeerde knop drukken. Zo frustrerend!
 5. **Total Blocking Time (TBT):** Voorkom dat je pagina vastloopt door zware functies. Optimaliseer je code!
  
+### Hoe kun je dit testen?
+
+Dit kun je testen via Lighthouse of services zoals Lightspeed Insights.
+
 ### Bronnen
 - [Lighthouse Performance Score Metrics](https://developer.chrome.com/docs/lighthouse/performance/performance-scoring#metric-scores)
 
