@@ -29,6 +29,46 @@ Dit kun je testen via Lighthouse of services zoals Pagespeed Insights.
 ### Bronnen
 - [Lighthouse Performance Score Metrics](https://developer.chrome.com/docs/lighthouse/performance/performance-scoring#metric-scores)
 
+## 4. Kleur en kleurenblindheid
+
+**Kleurenblindheid:** kleuren niet kunnen waarnemen zoals ze in werkelijkheid zijn.
+
+**Volledige kleurenblindheid:** zwart, wit en grijs waarneming.
+
+**Deuteranopia:** meest voorkomend, moeite hebben met het onderscheiden van de kleuren rood en groen.
+ 
+Bij deze feature test je of het kleurcontrast binnen een website voldoende is voor gebruikers om content te kunnen onderscheiden en of de tekst goed leesbaar is.
+
+### Mogelijke problemen
+
+- **Laag kleur contrast:** tekst is moeilijker te lezen
+- Door kleuren met een hoger kleurencontrast te gebruiken, zijn items beter te onderscheiden van elkaar
+- Labels, symbolen en iconen gebruiken
+- Patronen en textuur gebruiken in charts of grafieken voor een duidelijke onderscheiding
+- Bepaalde kleuren combinaties vermijden
+ 
+### Hoe kan je dit testen?
+
+- WCAG guideline on accessibility
+- Level A & AA: normale tekst heeft een minimum contrast ratio van 4.5:1 nodig, grote tekst een minimum contrast ratio van 3:1
+- Level AAA: normale tekst ratio van 7:1 en grote tekst een ratio van 4.5:1
+- Lighthouse accessibility test
+- Colorblindly chrome extension: extensie voor het nabootsen van een website dat wordt waargenomen door een kleurenblinde
+
+## 5. muis / trackpad
+
+De gemiddelde gebruiker gebruikt een muis of trackpad tijdens het surfen op de browser, maar wat als je geen muis en trackpad kunt gebruiken?
+Bij deze feature test je of een website ook goed te gebruiken is voor mensen die geen muis of trackpad gebruiken, maar bijv. alleen de keyboard.
+ 
+### Mogelijke problemen
+
+- Niet goed door de website kunnen navigeren
+- Verkeerde volgorde tijdens het tabben
+ 
+### Hoe kun je dit testen?
+
+- Keyboard test
+
 ## 6. JavaScript
  
 ### Wat als Javascript niet werkt?
