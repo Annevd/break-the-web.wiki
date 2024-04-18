@@ -101,39 +101,67 @@ Je kan de link naar het stylesheet of document van het font verwijderen/aanpasse
 
 **Volledige kleurenblindheid:** zwart, wit en grijs waarneming.
 
-**Deuteranopia:** meest voorkomend, moeite hebben met het onderscheiden van de kleuren rood en groen.
+* Rood-groenkleurenzienstoornis: meest voorkomend, moeite hebben met het onderscheiden van de kleuren rood en groen (door deuteranomalie of deuteranopie)
  
-Bij deze feature test je of het kleurcontrast binnen een website voldoende is voor gebruikers om content te kunnen onderscheiden en of de tekst goed leesbaar is.
+* Kleurcontrast: het verschil in de ene kleur met de ander
 
-### Mogelijke problemen
+### Mogelijke problemen & oplossingen
 
-- **Laag kleur contrast:** tekst is moeilijker te lezen
-- Door kleuren met een hoger kleurencontrast te gebruiken, zijn items beter te onderscheiden van elkaar
-- Labels, symbolen en iconen gebruiken
-- Patronen en textuur gebruiken in charts of grafieken voor een duidelijke onderscheiding
-- Bepaalde kleuren combinaties vermijden
+Bij onvoldoende contrast in kleur van een tekst en zijn achtergrond, kunnen zich de volgende problemen voordoen:
+
+* De tekst is door de gebruiker moeilijk te lezen
+* Items binnen een website die naast elkaar staan zijn niet goed te onderscheiden van elkaar
+* Rode of groene warning messages kunnen door kleurenblinden niet goed begrepen worden
+* Text overlays op images of videos kunnen moeilijk leesbaar zijn
+* Links niet kunnen detecteren binnen een lap tekst door onvoldoende contrast
+
+Je kan voor een betere toegankelijkheid zorgen door rekening te houden met het volgende:
+
+* Kleuren met een betere kleurcontrast gebruiken
+* Labels en symbolen gebruiken voor een betere toegankelijkheid
+* Patronen en textures gebruiken in grafieken voor een duidelijke onderscheiding
+* Bepaalde kleuren combinaties vermijden
+* De opaciteit van de achtergrond verminderen bij een text overlay
+* Links een aparte styling geven
  
 ### Hoe kan je dit testen?
 
-- WCAG guideline on accessibility
-- Level A & AA: normale tekst heeft een minimum contrast ratio van 4.5:1 nodig, grote tekst een minimum contrast ratio van 3:1
-- Level AAA: normale tekst ratio van 7:1 en grote tekst een ratio van 4.5:1
-- Lighthouse accessibility test
-- Colorblindly chrome extension: extensie voor het nabootsen van een website dat wordt waargenomen door een kleurenblinde
+* WCAG: the web content accessibility guideline volgens als referentie voor een betere toegankelijkheid. Het WCAG heeft 3 niveaus van toegankelijkheid A, AA en AAA, probeer zoveel mogelijk te streven naar level AA.
+ 
+* Lighthouse accessibility test: een algemene test op toegankelijkheid op een website, waarmee dus o.a. ook op kleurcontrast wordt getest.
+ 
+* color contrast accessibility validator: een tool waarmee je kunt testen of het kleurcontrast binnen je website voldoende is volgens de WCAG guideline.
+ 
+* Colorblindly Chrome extension: een extensie voor het nabootsen van een website dat wordt waargenomen door een kleurenblinde.
+
+### Bronnen
+
+* [understanding colorblindness](https://www.a11yproject.com/posts/understanding-colourblindness/)
+* [what is color contrast?](https://www.a11yproject.com/posts/what-is-color-contrast/)
+* [WCAG contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
 
 ## 5. muis / trackpad
 
-De gemiddelde gebruiker gebruikt een muis of trackpad tijdens het surfen op de browser, maar wat als je geen muis en trackpad kunt gebruiken?
-Bij deze feature test je of een website ook goed te gebruiken is voor mensen die geen muis of trackpad gebruiken, maar bijv. alleen de keyboard.
- 
+De gemiddelde gebruiker gebruikt een muis of een trackpad tijdens het surfen op de browser. Maar wat als je vanwege omstandigheden, bijv. een motorische beperking geen fijne motoriek hebt en dus geen muis of trackpad kunt bedienen? Hier is een oplossing voor: het gebruik van een keyboard. Meestal wordt de tab-toets gebruikt voor het navigeren door interactieve elementen binnen een website.
+
 ### Mogelijke problemen
 
-- Niet goed door de website kunnen navigeren
-- Verkeerde volgorde tijdens het tabben
+Gebruikers met een keyboard-only kunnen vaak niet goed door een website navigeren omdat ze de volgende problemen tegen komen:
+ 
+* Geen duidelijke focus op interactieve elementen
+* Verwarring door focus op elementen die niet interactief zijn
+* Onlogische volgorde tijdens het tabben
+* Keyboard focus dat ergens vast blijft hangen in de content, eg. de menu.
  
 ### Hoe kun je dit testen?
 
-- Keyboard test
+* De handmatige keyboard test: zelf met de tab-toets door je website heen tabben om te kijken of deze goed te navigeren is. Hierbij kun je letten op de DOM-order en keyboard focus op interactieve elementen
+* Het begint eigenlijk al met je HTML, namelijk de juiste html semantiek gebruiken voor interactieve elementen. Met CSS interactieve elementen een andere styling geven.
+
+### Bronnen:
+
+* [keyboard techniques](https://webaim.org/techniques/keyboard/)
+* [keyboard accessibility fundamentals](https://www.w3.org/WAI/fundamentals/accessibility-principles/#keyboard)
 
 ## 6. JavaScript
  
