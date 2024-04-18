@@ -132,3 +132,7 @@ Om er voor te zorgen dat je menu nog werkt als Javascript uitstaat kan je gebrui
 
 UI states voor de forms zijn volledig met CSS te maken, je hebt daar niet per se Javascript voor nodig.
 Je kan gebruik maken van pseudo-classes zoals bijvoorbeeld `:invalid` of `:disabled`.
+
+## Conclusie
+
+De website van Hema zit redelijk goed in elkaar. Er valt nog veel te verbeteren bij de Total Blocking Time. Zorg er bijvoorbeeld voor dat je Javascript bestanden zo klein mogelijk zijn, zodat de website ze sneller kan laden. Ook is het good practice om een hele grote DOM size zo veel mogelijk te beperken. 
