@@ -1,6 +1,6 @@
 # Features
 
-Voordat we aan het testen beginnen hebben we eerst in een groepje alle features onderzocht en wat voor impact het zou kunnen hebben op een website.
+Voordat we aan het testen beginnen hebben we eerst in een groepje alle features onderzocht en wat voor impact het zou kunnen hebben op een website. Ik heb Ad/contentblockers & aan de hand van mijn onderzoek Javascript onderzocht. De rest hebben we onderverdeeld.
 
 ## 1. Performance test & Internet snelheid
 Een performance test zoals Lighthouse of PageSpeed Insights is eigenlijk zoals een snelheidsmeter voor websites. Het kijkt naar dingen zoals hoe snel je site laadt en hoe soepel het werkt. Het helpt developers om te testen of hun site snel genoeg is en of er dingen zijn die ze kunnen verbeteren voor een betere User Experience!
@@ -28,6 +28,72 @@ Dit kun je testen via Lighthouse of services zoals Pagespeed Insights.
 
 ### Bronnen
 - [Lighthouse Performance Score Metrics](https://developer.chrome.com/docs/lighthouse/performance/performance-scoring#metric-scores)
+
+## 2. Afbeeldingen
+ 
+ 
+### Wat gebeurt er als afbeeldingen niet kunnen worden getoond?
+ 
+Als een afbeelding niet kan worden getoond, komt dat vaak doordat er een fout is in het path van de image. Dan komt er vaak een klein icoontje van een image file te staan, zoals hieronder.
+ 
+<img width="200" src="https://github.com/Annevd/break-the-web/assets/144004647/1c93bd14-3ed8-4aae-b297-83c771647cb0">
+ 
+Als je de image een width en height heb gegeven, neemt het nog steeds die ruimte in, en heeft het ook dezelfde andere styling elementen, zoals de border enz. Ook voorkomt een vaste width en height een layout shift, wat ook weer voor problemen en verwarring kan zorgen.
+ 
+Als de image een alt heeft, dan komt die er te staan.
+ 
+<img width="200" src="https://github.com/Annevd/break-the-web/assets/144004647/750dfd2f-da86-4d92-b18c-01f165c0da5e">
+ 
+Dit toont ook weer aan dat de alt van een img erg belangrijk is, en dat het belangrijk is dat er ook echt staat wat de image is.
+ 
+ 
+### Werkt de site verder nog?
+ 
+Ja, het kan alleen voor verwarring zorgen. Het werkt het beste wanneer een image en vaste height en width heeft om layout shifts te voorkomen, en een alt heeft zodat iemand nog steeds wat er zou moeten staan.
+ 
+ 
+### Hoe kan je dit testen?
+ 
+Dit kan je testen door een onjuist path voor een image in te voeren, en het effect te zien. Ik heb hier geen online tools voor kunnen vinden.
+
+## 3. Custom Fonts
+
+### Wat als custom fonts niet werken?
+
+Als custom fonts niet werken, word automatisch Times gebruikt, het automatische font van de meeste browsers.
+
+![image](https://github.com/Annevd/break-the-web/assets/144004647/0f1d9030-e495-4925-b592-b946c81a3ffb)
+
+![image](https://github.com/Annevd/break-the-web/assets/144004647/438ad164-42c5-4db0-9f02-f2166276aee0)
+
+ 
+Dit is een serif font, wat niet super fijn is om veel tekst te lezen op een scherm. Hiervoor kun je een fallback meegeven in css, vaak word hier arial, helvetica, sans-serif gebruikt. Dit is ook een font die automatisch in browsers zit ingebouwd, en kan dus altijd geladen worden.
+
+### Werkt de site verder nog?
+
+Ja. Het kan wel voor problemen zorgen wanneer de tekst in bijvoorbeeld de header specifiek gestyled is, waardoor bij het fallback of Times font de styling er niet goed uit zet, of bijvoorbeeld niet volledig in beeld is.
+
+### Hoe kan je dit testen?
+
+Je kan de link naar het stylesheet of document van het font verwijderen/aanpassen zodat het niet meer klopt, en zelf hier de impact van zien. Ik heb hier geen online tools voor kunnen vinden.
+
+### Wat als icon fonts niet werken?
+
+Icon fonts worden door browsers gezien als tekst. Dit word opeghaald met een HTTP request, en wanneer dit niet lukt of erg traag gaat, resulteert dit in FOUC, flash of unstyled content. Hierdoor kunnen de icons geladen worden als een simpel vierkant, of soms als andere soorten tekens of symbolen. Het kan ook dat geladen word als een leeg vlak. Dit is verwarrend voor de gebruiker.
+Ook worden Icon Fonts over het algemeen als tekst gezien door browsers, waardoor het niet direct accessible is. Zo kan het zijn dat screen readers het icoon overslaan, of unpronouncable zeggen.
+Een beter alternatief zijn SVG icons, omdat svgs semantisch gezien wel afbeeldingen zijn.
+
+### Werkt de site verder nog?
+
+Ja maar nee. De site heeft nog zijn functionaliteit. maar het kan dingen erg onduidelijk maken.
+
+### Hoe kan je dit testen?
+
+Je kan de link naar het stylesheet of document van het font verwijderen/aanpassen zodat het niet meer klopt, en zelf hier de impact van zien. Ik heb hier geen online tools voor kunnen vinden.
+
+### Bronnen
+
+- [van alles over icon fonts en alternatieven](https://www.irigoyen.dev/blog/2021/02/17/stop-using-icon-fonts/#flash-of-unstyled-content-(fouc))
 
 ## 4. Kleur en kleurenblindheid
 
