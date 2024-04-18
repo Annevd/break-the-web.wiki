@@ -135,4 +135,10 @@ Je kan gebruik maken van pseudo-classes zoals bijvoorbeeld `:invalid` of `:disab
 
 ## Conclusie
 
-De website van Hema zit redelijk goed in elkaar. Er valt nog veel te verbeteren bij de Total Blocking Time. Zorg er bijvoorbeeld voor dat je Javascript bestanden zo klein mogelijk zijn, zodat de website ze sneller kan laden. Ook is het good practice om een hele grote DOM size zo veel mogelijk te beperken. 
+De website van Hema zit redelijk goed in elkaar. Er valt nog veel te verbeteren bij de **Total Blocking Time**. Zorg er bijvoorbeeld voor dat je Javascript bestanden zo klein mogelijk zijn, zodat de website ze sneller kan laden. Ook is het good practice om een hele grote DOM size zo veel mogelijk te beperken. Optimaliseer je code! Om de **Speed index** te verbeteren moet je ervoor zorgen dat je je afbeeldingen optimaliseert en alle onnodige code verwijdert.
+
+Met ad/contentblockers werkt de website van HEMA goed. De snelheid is iets minder snel maar daar zal je als gebruiker niet veel van merken. Ook mis je als gebruiker popups voor cookies, of bijvoorbeeld korting bij het aanmelden van de nieuwsbrief. Dit beïnvloed daarentegen _niet_ de experience van de gebruiker.
+
+Op het gebied van functionaliteit zonder Javascript is er ook nog ruimte voor verbetering. Je kan niet door het menu heen tabben of klikken, je kan niet door de carrousels in, UI states vallen weg en eigenlijk alles wat je nodig hebt voor een degelijker USer Experience valt weg. Voor de carrousels zijn makkelijke oplossingen beschikbaar met CSS zoals het gebruiken van een `overflow: scroll;` en in de CSS kan je misschien zelfs gebruik maken van een `:target` om het menu te kunnen openen als Javascript niet wordt ondersteund. Ook kan je UI states bijna volledig met CSS maken.
+
+Over het algemeen is de website van HEMA goed bruikbaar, de performance en het gebruik van adblockers heeft amper invloed op de User Experience. Mocht je de site willen bezoeken zonder Javascript, dan kan je misschien beter naar een andere webshop gaan.
