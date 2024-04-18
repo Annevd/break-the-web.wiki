@@ -158,7 +158,7 @@ Gebruikers met een keyboard-only kunnen vaak niet goed door een website navigere
 * De handmatige keyboard test: zelf met de tab-toets door je website heen tabben om te kijken of deze goed te navigeren is. Hierbij kun je letten op de DOM-order en keyboard focus op interactieve elementen
 * Het begint eigenlijk al met je HTML, namelijk de juiste html semantiek gebruiken voor interactieve elementen. Met CSS interactieve elementen een andere styling geven.
 
-### Bronnen:
+### Bronnen
 
 * [keyboard techniques](https://webaim.org/techniques/keyboard/)
 * [keyboard accessibility fundamentals](https://www.w3.org/WAI/fundamentals/accessibility-principles/#keyboard)
