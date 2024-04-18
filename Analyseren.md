@@ -144,6 +144,8 @@ Bij deze feature test je of een website ook goed te gebruiken is voor mensen die
 - Formulieren worden niet gevalideerd, dus je kunt per ongeluk onjuiste gegevens verzenden.
 - Geen coole visuele effecten zoals animaties of hover-effecten, dus de site ziet er misschien een beetje saai uit.
 - Moderne webapplicaties met geavanceerde functies zoals kaarten of online betalingen werken mogelijk helemaal niet.
+- Veel UI states worden niet weergegeven, dit zorgt voor onduidelijkheden.
+- Je kunt niet door het menu navigeren als dit alleen met Javascript is gemaakt.
  
 ### Hoe kun je je website zo goed mogelijk laten werken zonder JavaScript?
  
@@ -160,6 +162,11 @@ Gebruik semantische HTML-elementen voor navigatie, inhoud en formulieren, zodat 
 **JavaScript (Laag 3 - Optionele enhancements - The fun stuff):**
 * Voeg optioneel JavaScript toe om de gebruikerservaring te verbeteren en interactieve functies toe bouwen.
 * Gebruik JavaScript voor het implementeren van dynamische elementen zoals modale vensters, dropdown-menu's en carrousels, maar zorg ervoor dat de basisfunctionaliteit van de website nog steeds werkt zonder JavaScript.
+
+**Mogelijke oplossingen:**
+* Maak gebruik van een `overflow` en `scroll-snap` bij carrousels zodat gebruikers ook zonder Javascript toegang hebben tot alle content.
+* Voor zeer belangrijke dingen zoals een navigatie kan je nadenken of het handig is deze ook met alleen CSS te maken, zodat gebruikers alsnog jouw website kunnen navigeren.
+* Maak UI states met CSS waar mogelijk.
  
 ### Hoe kun je dit testen?
 
